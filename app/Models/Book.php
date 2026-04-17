@@ -18,5 +18,13 @@ class Book extends Model
         'book_price',
         'book_stock',
         'book_status',
+        'book_barcode',
+        'id_category'
     ];
+    public function category()
+    {
+        return $this->belongsTo(Category::class, 'id_category', 'id_category');
+    }
 }
+
+

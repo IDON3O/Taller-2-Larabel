@@ -14,6 +14,9 @@ class BookFactory extends Factory
             'book_price'       => fake()->randomFloat(2, 5, 200),
             'book_stock'       => fake()->numberBetween(0, 100),
             'book_status'      => fake()->boolean(),
+            'book_barcode'     => fake()->bothify('####??####??'),
+            'id_category'      => \App\Models\Category::inRandomOrder()->value('id_category'),
         ];
     }
 }
+

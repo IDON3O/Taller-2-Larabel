@@ -19,6 +19,8 @@ class BookRequest extends FormRequest
             'book_price'       => 'required|numeric|min:0',
             'book_stock'       => 'required|integer|min:0',
             'book_status'      => 'required|boolean',
+            'book_barcode'     => 'required|string|max:100',
+            'id_category'      => 'required|exists:categories,id_category',
         ];
     }
 }
